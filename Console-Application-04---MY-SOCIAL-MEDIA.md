@@ -28,6 +28,8 @@ This is an application that allows a user to utilise the functions of a computer
 <img width="546" alt="Screenshot 2023-03-31 at 14 35 38" src="https://user-images.githubusercontent.com/114670402/229137808-dd3b434b-28fd-4ba2-bd55-4f8345402f53.png">
 <img width="553" alt="Screenshot 2023-03-31 at 14 35 11" src="https://user-images.githubusercontent.com/114670402/229137831-4495ab8c-a002-47b5-b996-3471972e9ea3.png">
 
+(Note that testing was compleated online to test for compatibility and to allow for a slightly more appealing appearance, https://www.programiz.com/csharp-programming/online-compiler/)
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
